@@ -5,6 +5,8 @@ Sans compte, sans serveur : tout reste sur ton téléphone.
 
 👉 **[Ouvrir l'app](https://douris.github.io/Adp-/)** · gratuite · iPhone et Android
 
+☕ [Offrir un café](https://buymeacoffee.com/douris) · 💻 [Code source](https://github.com/douris/Adp-)
+
 ---
 
 ## Pour qui ?
@@ -90,6 +92,14 @@ C'est normal si l'app est déjà installée : le dernier écran affiche « C'est
 
 **L'app est-elle liée à ADP ou à mon employeur ?**
 Non. C'est un outil personnel et indépendant : elle ne se connecte à aucun service, tu saisis ou colles toi-même tes horaires.
+
+## Soutenir le projet
+
+L'app est gratuite, sans publicité et sans collecte de données. Si elle te rend service, tu peux m'offrir un café :
+
+☕ **[buymeacoffee.com/douris](https://buymeacoffee.com/douris)**
+
+Le code source est ouvert : **[github.com/douris/Adp-](https://github.com/douris/Adp-)**. Une idée, un bug ? Ouvre une issue sur GitHub.
 
 ---
 

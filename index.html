@@ -162,6 +162,9 @@
     .unit-in input::-webkit-inner-spin-button { -webkit-appearance: none; }
     .unit-in i { font-style: normal; color: var(--muted); width: 14px; }
     label.row { cursor: pointer; }
+    a.sec-btn { text-align: center; text-decoration: none; }
+    .sec-btn.coffee { background: #ffdd00; color: #1c1c1e; }
+    .link-row { display: flex; align-items: center; justify-content: space-between; margin-top: 14px; padding-top: 14px; border-top: 1px solid var(--line); color: var(--accent); font-weight: 600; text-decoration: none; }
     .slip-btn { display: flex; align-items: center; justify-content: center; gap: 8px; margin: 0 0 14px; }
     .slip-btn svg { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
     .slip { background: var(--card); border-radius: 14px; padding: 10px 12px; font-family: ui-monospace, Menlo, monospace; font-size: 11.5px; color: var(--muted); margin-bottom: 14px; box-shadow: inset 0 0 0 1px var(--line); }
@@ -720,6 +723,8 @@
       <button class="sec-btn" type="button" id="checkUpdate">Rechercher une mise à jour</button>
       <button class="sec-btn" type="button" id="obReplay">Revoir la présentation</button>
       <details class="news" id="news"><summary>Nouveautés</summary><div id="newsList"></div></details>
+      <a class="sec-btn coffee" href="https://buymeacoffee.com/douris" target="_blank" rel="noopener">☕ Offrir un café</a>
+      <a class="link-row" href="https://github.com/douris/Adp-" target="_blank" rel="noopener"><span>Code source du projet</span><span class="chev">›</span></a>
     </section>
 
     <div class="footer-actions"><button class="link-btn" type="button" id="wipe">Effacer tout l'historique</button></div>
